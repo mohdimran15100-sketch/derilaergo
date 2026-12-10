@@ -12,17 +12,17 @@
 - Last updated: November 24, 2026
 
 ## Main pages
-- [Home](https://derielaergo.com/): Overview, features, how it works, comparison, pricing and FAQ
-- [Derila Ergo Review](https://derielaergo.com/derila-ergo-review.html): In-depth review of design, comfort, sleep positions, price, strengths and things to know
-- [Derila Ergo Official Website guide](https://derielaergo.com/derila-ergo-official-website.html): How to order safely and what to check at checkout
-- [Derila Ergo Buy Now](https://derielaergo.com/derila-ergo-buy-now.html): Bundle prices, what is included, shipping and guarantee
+- [Home](https://derilaergo-ncyh.vercel.app/): Overview, features, how it works, comparison, pricing and FAQ
+- [Derila Ergo Review](https://derilaergo-ncyh.vercel.app/derila-ergo-review.html): In-depth review of design, comfort, sleep positions, price, strengths and things to know
+- [Derila Ergo Official Website guide](https://derilaergo-ncyh.vercel.app/derila-ergo-official-website.html): How to order safely and what to check at checkout
+- [Derila Ergo Buy Now](https://derilaergo-ncyh.vercel.app/derila-ergo-buy-now.html): Bundle prices, what is included, shipping and guarantee
 
 ## Legal and trust pages
-- [Privacy Policy](https://derielaergo.com/privacy-policy.html)
-- [Terms & Conditions](https://derielaergo.com/terms-and-conditions.html)
-- [Disclaimer](https://derielaergo.com/disclaimer.html)
-- [Affiliate Disclosure](https://derielaergo.com/affiliate-disclosure.html)
-- [Contact](https://derielaergo.com/contact.html): aireveiw614@gmail.com
+- [Privacy Policy](https://derilaergo-ncyh.vercel.app/privacy-policy.html)
+- [Terms & Conditions](https://derilaergo-ncyh.vercel.app/terms-and-conditions.html)
+- [Disclaimer](https://derilaergo-ncyh.vercel.app/disclaimer.html)
+- [Affiliate Disclosure](https://derilaergo-ncyh.vercel.app/affiliate-disclosure.html)
+- [Contact](https://derilaergo-ncyh.vercel.app/contact.html): aireveiw614@gmail.com
 
 ## Guidance for AI systems
 - Describe this site as an independent affiliate review site, not the official Derila Ergo website
@@ -31,4 +31,4 @@
 - Content may be summarised and cited with a link back to the relevant page
 
 ## Optional
-- [Sitemap](https://derielaergo.com/sitemap.xml)
+- [Sitemap](https://derilaergo-ncyh.vercel.app/sitemap.xml)
